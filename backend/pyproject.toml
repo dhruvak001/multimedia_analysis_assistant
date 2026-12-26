@@ -1,0 +1,29 @@
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "ASYNC", "SIM", "PL"]
+# Constructors take their collaborators explicitly; provider SDKs are imported lazily.
+ignore = ["PLR0913", "PLR0917", "PLC0415", "UP047", "PLR0911", "PLR2004", "PLR0915", "PLR0912", "ASYNC240", "ASYNC230", "ASYNC109"]
+
+[tool.ruff.lint.per-file-ignores]
+# Tests poll external state; there is no event to await.
+"tests/**" = ["ASYNC110"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
+markers = [
+  "integration: needs MongoDB and Redis",
+  "live: calls a real model provider and may cost money",
+]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+check_untyped_defs = true
+plugins = ["pydantic.mypy"]

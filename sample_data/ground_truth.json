@@ -1,0 +1,82 @@
+{
+  "IMG_4821.jpg": {
+    "facts": "A red car on a road under a blue sky with a sun."
+  },
+  "IMG_4822.png": {
+    "facts": "A person in a green jacket and yellow helmet riding a bicycle."
+  },
+  "IMG_4823.webp": {
+    "facts": "Two red apples, a banana and a blue mug on a table; sign reads FRESH FRUIT DAILY."
+  },
+  "clip_0017.mp4": {
+    "duration": 30,
+    "events": {
+      "person_in_blue_shirt_enters": 8,
+      "red_box_placed_on_table": 20,
+      "person_leaves": [
+        24,
+        28
+      ]
+    },
+    "speech": [
+      {
+        "start": 2.0,
+        "end": 3.86,
+        "text": "This is the camera in room two B."
+      },
+      {
+        "start": 14.5,
+        "end": 17.31,
+        "text": "Good morning. I brought the prototype with me."
+      },
+      {
+        "start": 20.5,
+        "end": 22.87,
+        "text": "I am leaving the red box on the table for Sam."
+      }
+    ]
+  },
+  "clip_0018.mp4": {
+    "duration": 20,
+    "events": {
+      "launch_plan_appears": 6,
+      "budget_appears": 13
+    },
+    "speech": []
+  },
+  "rec_0392.mp3": {
+    "duration": 36,
+    "speech": [
+      {
+        "start": 0.5,
+        "end": 2.95,
+        "text": "Hello team, and welcome to the weekly sync."
+      },
+      {
+        "start": 6.0,
+        "end": 9.73,
+        "text": "The design review went well, and the client approved the new layout."
+      },
+      {
+        "start": 13.0,
+        "end": 16.73,
+        "text": "Please note, the project deadline is Friday, March twelfth."
+      },
+      {
+        "start": 20.0,
+        "end": 21.69,
+        "text": "Priya will own the testing plan."
+      },
+      {
+        "start": 25.0,
+        "end": 27.12,
+        "text": "Our budget is forty thousand dollars."
+      },
+      {
+        "start": 31.0,
+        "end": 32.83,
+        "text": "We will meet again next Tuesday morning."
+      }
+    ]
+  }
+}
